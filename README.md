@@ -1,6 +1,7 @@
 # Data Science & Generative AI Submissions
 
 **Module:** IB2AD0 Data Science and Generative AI, Warwick Business School
+
 **Student:** u5743847
 
 ## Description
@@ -12,36 +13,35 @@ Each notebook was completed in Google Colab and builds on the module's seminar m
 ## Table of Contents
 
 ### Week 2: Data Wrangling and EDA
-- [2.01 Data and Feature Engineering in Pandas](./Week_2/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb)
-- [2.02 Joining DataFrames](./Week_2/2_02_Joining_DataFrames_COMPLETED.ipynb)
-- [2.03 Calculated Fields, Indexing and Subsetting](./Week_2/2_03_Calculated_Fields_Indexing_and_Subsetting_COMPLETED.ipynb)
-- [2.04 Transforms and Concatenation](./Week_2/2_04_Transforms_and_Concatenation_COMPLETED.ipynb)
-- [2.05 Exploratory Data Analysis](./Week_2/2_05_Exploratory_Data_Analysis_COMPLETED.ipynb)
+- [2.02 Joining DataFrames](./Assignment_u5743847_2_02_Joining_DataFrames.ipynb)
+- [2.03 Calculated Fields, Indexing and Subsetting](./Assignment_u5743847_2_03_Calculated_Fields%2C_Indexing_and_Subsetting.ipynb)
+- [2.04 Transforms and Concatenation](./Assignment_u5743847_2_04_Transforms_and_Concatenation.ipynb)
+- [2.05 Exploratory Data Analysis](./Assignment_u5743847_2_05_exploratory_data_analysis.ipynb)
 
 ### Week 3: Statistical EDA
-- [3.0X Statistical Exploratory Data Analysis](./Week_3/3_0X_Statistical_Exploratory_Data_Analysis_COMPLETED.ipynb)
+- [3.0X Statistical Exploratory Data Analysis](./Assignment_u5743847_3_0X_Statistical_Exploratory_Data_Analysis.ipynb)
 
 ### Week 4: Regression and Decision Trees
-- [4.01 Linear Regression (Statistics vs Machine Learning)](./Week_4/4_01_Linear_Regression_statistics_vs_machine_learning_COMPLETED.ipynb)
-- [4.01 Decision Trees](./Week_4/4_01_Decision_Trees_COMPLETED.ipynb)
-- [4.02 Logistic Regression](./Week_4/4_02_Logistic_Regression_COMPLETED.ipynb)
+- [4.01 Linear Regression (Statistics vs Machine Learning)](./Assignment_u5743847_4_01_Linear_Regression_%28statistics_vs_machine_learning%29.ipynb)
+- [4.01 Decision Trees](./Assignment_u5743847_4_01_Decision_Trees.ipynb)
+- [4.02 Logistic Regression](./Assignment_u5743847_4_02_Logistics_Regression.ipynb)
 
 ### Week 5: Ensemble Models
-- [5.01 Random Forest and Gradient Boosting Decision Trees](./Week_5/5_01_Random_Forest_and_GBDT_COMPLETED.ipynb)
-- [5.02 Modelling Hackathon](./Week_5/5_02_Modelling_Hackathon_COMPLETED.ipynb)
+- [5.01 Random Forest and Gradient Boosting Decision Trees](./Assignment_u5743847_5_01_Random_Forest_and_GBDT.ipynb)
+- [5.02 Modelling Hackathon](./Assignment_u5743847_5_02_Modelling_Hackathon.ipynb)
 
 ### Week 6: Neural Networks and ML in Practice
-- [6.01 Logistic Regression in PyTorch](./Week_6/6_01_logistic_regression_in_pytorch_COMPLETED.ipynb)
-- [6.02 Deep Neural Networks 101](./Week_6/6_02_DNN_101_COMPLETED.ipynb)
-- [6.03 ML in Practice](./Week_6/6_03_ML_in_practice_COMPLETED.ipynb)
-- [6.X Fundamental Maths for Deep Learning](./Week_6/6_X_fundamental_math_for_DL_COMPLETED.ipynb)
+- [6.01 Logistic Regression in PyTorch](./Assignment_u5743847_6_01_logistic_regression_in_pytorch.ipynb)
+- [6.02 Deep Neural Networks 101](./Assignment_u5743847_6_02_DNN_101.ipynb)
+- [6.03 ML in Practice](./Assignment_u5743847_6_03_ML_in_practice.ipynb)
+- [6.X Fundamental Maths for Deep Learning](./Assignment_u5743847_6_X_fundamental_math_for_DL.ipynb)
 
 ### Week 7: Computer Vision and Self-Attention
-- [7.01 Convolutional Neural Networks](./Week_7/7_01_convolutional_neural_networks_COMPLETED.ipynb)
-- [7.X Illustrated Self-Attention](./Week_7/7_X_illustrated_self_attention_COMPLETED.ipynb)
+- [7.01 Convolutional Neural Networks](./Assignment_u5743847_7_01_convolutional_neural_networks.ipynb)
+- [7.X Illustrated Self-Attention](./Assignment_u5743847_7_X_illustrated_self_attention_.ipynb)
 
 ### Week 8: Transformers
-- [8.01 Transformer Backbone and Fine-tuning](./Week_8/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb)
+- [8.01 Transformer Backbone and Fine-tuning](./Assignment_u5743847_8_01_Transformer_Backbone_and_Finetuning.ipynb)
 
 ## Tools and Libraries
 
