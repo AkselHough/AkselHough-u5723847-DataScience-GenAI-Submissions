@@ -43,9 +43,6 @@ Each notebook was completed in Google Colab and builds on the module's seminar m
 ### Week 8: Transformers
 - [8.01 Transformer Backbone and Fine-tuning](./Week_8/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb)
 
-### In-Class Test
-- [In-Class Test: EDA and Data Preparation (07/12/2026)](./In_Class_Test/u5743847_Data_Science_&_Generative_AI_07_12_2026.ipynb)
-
 ## Tools and Libraries
 
 - **Python** in Google Colab
