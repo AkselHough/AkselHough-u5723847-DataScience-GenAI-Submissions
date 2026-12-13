@@ -6,7 +6,7 @@
 
 ## Description
 
-This repository contains all assignment notebooks, data analysis and code developed for the Data Science & Generative AI module. It follows the full data science lifecycle, from data cleaning and exploratory data analysis (EDA) to machine learning, deep learning and transformer models, and ends with the in-class test, in which I carried out EDA and data preparation on a life expectancy dataset.
+This repository contains all assignment notebooks, data analysis and code developed for the Data Science & Generative AI module. It follows the full data science lifecycle, from data cleaning and exploratory data analysis (EDA) to machine learning, deep learning and transformer models.
 
 Each notebook was completed in Google Colab and builds on the module's seminar materials.
 
