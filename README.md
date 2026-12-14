@@ -55,3 +55,5 @@ Each notebook was completed in Google Colab and builds on the module's seminar m
 ## License
 
 This work is released under the MIT License. See the [LICENSE](./LICENSE) file for details.
+
+## Please note that if the files don't load, try opening them in a different browser.
